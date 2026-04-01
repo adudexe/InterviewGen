@@ -1,0 +1,5 @@
+.env
+Dataset/
+interview_questions*
+venv/
+node_modules/
